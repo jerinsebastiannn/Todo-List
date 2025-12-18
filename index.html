@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO-LIST</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container mt-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+          <!-- Header Section -->
+          <div class="text-center mb-4">
+            <h1 class="display-4">My ToDo List</h1>
+            <p class="text-white">Stay organized and productive</p>
+          </div>
+
+          <!-- Input Form Section -->
+          <div class="card shadow-sm mb-4">
+            <div class="card-body p-4">
+              <div class="input-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  id="taskInput"
+                  placeholder="Add a new task..."
+                  aria-label="Task input field"
+                />
+                <button class="btn btn-primary" type="button" id="addTaskBtn">
+                  Add Task
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Task List Section -->
+          <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+              <h5 class="mb-0">Tasks</h5>
+            </div>
+            <div class="card-body p-0">
+              <ul class="list-group list-group-flush" id="taskList">
+                <!-- Tasks will be added here dynamically -->
+                <li class="list-group-item text-muted text-center py-4">
+                  No tasks yet. Add one to get started!
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Summary Section -->
+          <div class="mt-4 text-center">
+            <small class="text-white">
+              Total Tasks: <strong id="totalTasks">0</strong> | Completed:
+              <strong id="completedTasks">0</strong>
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./js/todo.js"></script>
+  </body>
+</html>
